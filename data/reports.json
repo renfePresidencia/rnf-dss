@@ -1,5 +1,18 @@
 [
   {
+    "id": "programado-0740",
+    "tipo": "PROGRAMADO",
+    "created": "2026-12-17 07:40",
+    "date_from": "2026-12-16 07:30",
+    "date_to": "2026-12-17 07:30",
+    "total": 102,
+    "rojo": 52,
+    "amarillo": 36,
+    "verde": 14,
+    "url_html": "reports/2026/12/17/programado-0740/index.html",
+    "url_pdf": "reports/2026/12/17/programado-0740/dossier.pdf"
+  },
+  {
     "id": "manual-0047",
     "tipo": "MANUAL",
     "created": "2026-11-29 00:47",

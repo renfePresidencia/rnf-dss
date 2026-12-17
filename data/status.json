@@ -1,17 +1,17 @@
 {
   "scheduled_time": "07:30",
   "last_run": {
-    "tipo": "MANUAL",
-    "created": "2026-11-29 00:47",
-    "total": 12,
-    "rojo": 9,
-    "amarillo": 2,
-    "verde": 1,
-    "url": "reports/2026/11/29/manual-0047/index.html"
+    "tipo": "PROGRAMADO",
+    "created": "2026-12-17 07:40",
+    "total": 102,
+    "rojo": 52,
+    "amarillo": 36,
+    "verde": 14,
+    "url": "reports/2026/12/17/programado-0740/index.html"
   },
-  "next_run": "2026-11-29 07:30",
-  "total_reports": 10,
+  "next_run": "2026-12-18 07:30",
+  "total_reports": 11,
   "repo_url": "https://github.com/renfePresidencia/rnf-dss",
   "pages_url": "https://renfePresidencia.github.io/rnf-dss/",
-  "generated_at": "2026-11-29 00:57"
+  "generated_at": "2026-12-17 08:12"
 }
